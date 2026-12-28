@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# ROS2 workspace
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Private planning document
+Robot_koji_slusa_plan.pdf
